@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="I'm Alive - Documentation Hub. Privacy Policy, Terms of Service, and Support.">
+    <meta name="keywords" content="I'm Alive app, privacy policy, terms of service, support, documentation">
+    <title>Documentation Hub - I'm Alive</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF6B35;
+            --primary-pink: #FFB5A7;
+            --primary-blue: #4A90E2;
+            --bg-white: #F7F7F7;
+            --text-primary: #2C2C2C;
+            --text-secondary: #8C8C8C;
+            --success-green: #52C41A;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, var(--primary-pink) 0%, var(--bg-white) 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary-orange);
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .hero-description {
+            max-width: 600px;
+            margin: 0 auto 40px;
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-primary);
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background: var(--primary-orange);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #E64A19;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-orange);
+            border: 2px solid var(--primary-orange);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-orange);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .card-link {
+            display: inline-block;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .card-link:hover {
+            color: var(--primary-orange);
+        }
+
+        .features-section {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            margin-bottom: 60px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .features-section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: var(--text-primary);
+            margin-bottom: 40px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .feature-item h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .feature-item p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, var(--primary-orange) 0%, var(--primary-pink) 100%);
+            border-radius: 20px;
+            padding: 50px;
+            color: white;
+            text-align: center;
+            margin-bottom: 60px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .contact-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            color: var(--primary-orange);
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        .contact-link:hover {
+            background: var(--bg-white);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-secondary);
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: var(--primary-orange);
+            text-decoration: underline;
+        }
+
+        .stats-section {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary-orange);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .tagline {
+                font-size: 18px;
+            }
+
+            .logo {
+                font-size: 60px;
+            }
+
+            .features-section {
+                padding: 30px 20px;
+            }
+
+            .contact-section {
+                padding: 30px 20px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🌅</div>
+            <h1>I'm Alive</h1>
+            <p class="tagline">"Every day is proof. You're still here."</p>
+            <p class="hero-description">
+                A simple daily check-in app to celebrate being alive. One tap. Every day. That's it.
+                Built with privacy first, no subscriptions, and a safety net that cares.
+            </p>
+
+            <div class="cta-buttons">
+                <a href="https://apps.apple.com/app/im-alive" class="btn btn-primary" target="_blank">
+                    📱 Download for iOS
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=app.imalive" class="btn btn-primary" target="_blank">
+                    🤖 Download for Android
+                </a>
+            </div>
+        </header>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <span class="stat-number">$7.99</span>
+                <span class="stat-label">One-Time Purchase</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Ads. Ever.</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Privacy Focused</span>
+            </div>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">📜</div>
+                <h2>Privacy Policy</h2>
+                <p>
+                    Learn how we protect your data, what information we collect, and how we use it.
+                    Spoiler: We never sell your data.
+                </p>
+                <a href="privacy-policy.html" class="card-link">Read Privacy Policy →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚖️</div>
+                <h2>Terms of Service</h2>
+                <p>
+                    Understand your rights and responsibilities when using I'm Alive.
+                    Clear, honest, and written in plain language.
+                </p>
+                <a href="terms-of-service.html" class="card-link">Read Terms of Service →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💬</div>
+                <h2>Support</h2>
+                <p>
+                    Need help? Have questions? Want to give feedback?
+                    We're here to help and we actually read every message.
+                </p>
+                <a href="mailto:developer@codescie.com" class="card-link">Contact Support →</a>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2>What Makes I'm Alive Different</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Privacy First</h3>
+                    <p>All data encrypted. No tracking. No ads. Your journal stays on your device.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Streak Tracking</h3>
+                    <p>Build momentum with daily check-ins. Watch your streak grow day by day.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">👥</div>
+                    <h3>Emergency Contacts</h3>
+                    <p>Safety net that alerts your contacts if you miss 3 days. Because people care.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📝</div>
+                    <h3>Private Journal</h3>
+                    <p>Capture moments with text and photos. Encrypted and completely private.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📊</div>
+                    <h3>Stats Dashboard</h3>
+                    <p>Track your progress. Celebrate milestones. See how many days you've lived.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>No Subscriptions</h3>
+                    <p>Pay once ($7.99). Own it forever. No recurring charges. Ever.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Days Alive Counter</h3>
+                    <p>See how many amazing days you've lived since birth. Every day counts.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🔔</div>
+                    <h3>Daily Reminders</h3>
+                    <p>Gentle notifications to check in. Customize when you want to be reminded.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you. Whether you have questions, feedback, or just want to say hi.</p>
+            <div class="contact-links">
+                <a href="mailto:developer@codescie.com" class="contact-link">
+                    📧 General Support
+                </a>
+                <a href="mailto:developer@codescie.com" class="contact-link">
+                    🔒 Privacy Questions
+                </a>
+                <a href="mailto:developer@codescie.com" class="contact-link">
+                    ⚖️ Legal Inquiries
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-links">
+                <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+                <a href="terms-of-service.html" class="footer-link">Terms of Service</a>
+                <a href="mailto:developer@codescie.com" class="footer-link">Support</a>
+                <a href="https://github.com/codesci-ai/im-alive" class="footer-link" target="_blank">GitHub</a>
+            </div>
+            <p>&copy; 2026 CODESCIENCE NETWORK TECHNOLOGY LIMITED. All rights reserved.</p>
+            <p style="margin-top: 20px; font-size: 18px;">
+                Every day is proof. You're still here. 🌅
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms of Service for I'm Alive - Daily check-in app">
+    <meta name="keywords" content="terms of service, user agreement, I'm Alive app">
+    <title>Terms of Service - I'm Alive</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #FF6B35;
+            --primary-pink: #FFB5A7;
+            --primary-blue: #4A90E2;
+            --bg-white: #F7F7F7;
+            --text-primary: #2C2C2C;
+            --text-secondary: #8C8C8C;
+            --success-green: #52C41A;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--bg-white);
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0 30px;
+            border-bottom: 2px solid var(--primary-orange);
+        }
+
+        .logo {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-orange);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        nav {
+            background-color: var(--bg-white);
+            padding: 20px 0;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        nav a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-size: 14px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--primary-pink);
+            color: white;
+        }
+
+        .content {
+            padding: 30px 0;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--bg-white);
+        }
+
+        h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        .highlight-box {
+            background-color: var(--bg-white);
+            border-left: 4px solid var(--primary-orange);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .info-box {
+            background-color: #E8F4FD;
+            border-left: 4px solid var(--primary-blue);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            background-color: #FFF7E6;
+            border-left: 4px solid #FAAD14;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 30px 0;
+            border-top: 2px solid var(--bg-white);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .contact-link {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            h3 {
+                font-size: 18px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            nav a {
+                display: block;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🌅</div>
+            <h1>Terms of Service</h1>
+            <p class="subtitle">I'm Alive - Daily Proof of Life</p>
+            <p class="last-updated">Last Updated: January 11, 2026</p>
+        </header>
+
+        <nav id="table-of-contents">
+            <ul>
+                <li><a href="#agreement">Agreement</a></li>
+                <li><a href="#eligibility">Eligibility</a></li>
+                <li><a href="#license">License</a></li>
+                <li><a href="#user-conduct">User Conduct</a></li>
+                <li><a href="#purchases">Purchases</a></li>
+                <li><a href="#emergency-contacts">Emergency Contacts</a></li>
+                <li><a href="#intellectual-property">Intellectual Property</a></li>
+                <li><a href="#disclaimers">Disclaimers</a></li>
+                <li><a href="#limitation-liability">Limitation of Liability</a></li>
+                <li><a href="#termination">Termination</a></li>
+                <li><a href="#changes">Changes to Terms</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <a href="index.html" class="back-link">← Back to Documentation Hub</a>
+
+            <div class="highlight-box">
+                <strong>Important Notice:</strong> By downloading, installing, or using I'm Alive ("the App"), you agree to be bound by these Terms of Service. If you do not agree, do not use the App.
+            </div>
+
+            <!-- Agreement -->
+            <section id="agreement">
+                <h2>1. Agreement to Terms</h2>
+
+                <h3>1.1 Acceptance of Terms</h3>
+                <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("User," "you," or "your") and CODESCIENCE NETWORK TECHNOLOGY LIMITED ("we," "us," or "our") regarding your use of the I'm Alive mobile application.</p>
+
+                <p>By using the App, you represent that:</p>
+                <ul>
+                    <li>You have read and understood these Terms</li>
+                    <li>You agree to be bound by these Terms</li>
+                    <li>You have the authority to enter into this agreement</li>
+                    <li>You meet the eligibility requirements described below</li>
+                </ul>
+
+                <h3>1.2 Additional Policies</h3>
+                <p>In addition to these Terms, your use of the App is also governed by:</p>
+                <ul>
+                    <li><a href="privacy-policy.html" class="contact-link">Privacy Policy</a> - How we collect and use your data</li>
+                    <li><a href="https://www.apple.com/legal/internet-services/itunes/appstore/dev/stdeula/" class="contact-link" target="_blank">Apple End User License Agreement (EULA)</a> - For iOS users</li>
+                    <li><a href="https://play.google.com/intl/en-US_us/about/play-terms/" class="contact-link" target="_blank">Google Play Terms of Service</a> - For Android users</li>
+                </ul>
+
+                <h3>1.3 Entire Agreement</h3>
+                <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and us regarding the App and supersede all prior agreements.</p>
+            </section>
+
+            <!-- Eligibility -->
+            <section id="eligibility">
+                <h2>2. Eligibility</h2>
+
+                <h3>2.1 Age Requirements</h3>
+                <div class="warning-box">
+                    <p><strong>Minimum Age:</strong></p>
+                    <ul>
+                        <li>You must be at least <strong>13 years old</strong> to use the App (16 in the EEA)</li>
+                        <li>If you are under 18, you must have parental or guardian consent</li>
+                        <li>We do not knowingly collect data from children under the minimum age</li>
+                    </ul>
+                </div>
+
+                <h3>2.2 Geographic Restrictions</h3>
+                <p>The App is available worldwide, but certain features may be restricted based on:</p>
+                <ul>
+                    <li>Local laws and regulations</li>
+                    <li>Platform availability (App Store / Google Play)</li>
+                    <li>Payment processing restrictions</li>
+                </ul>
+
+                <h3>2.3 Compliance with Laws</h3>
+                <p>You agree to use the App in compliance with:</p>
+                <ul>
+                    <li>All applicable local, state, national, and international laws</li>
+                    <li>All applicable regulations and rules</li>
+                    <li>These Terms of Service</li>
+                </ul>
+            </section>
+
+            <!-- License -->
+            <section id="license">
+                <h2>3. License to Use the App</h2>
+
+                <h3>3.1 License Grant</h3>
+                <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to:</p>
+                <ul>
+                    <li>Download and install the App on your personal device</li>
+                    <li>Use the App for your personal, non-commercial purposes</li>
+                    <li>Access the features and services we provide</li>
+                </ul>
+
+                <h3>3.2 License Restrictions</h3>
+                <p>You agree NOT to:</p>
+                <ul>
+                    <li>❌ Copy, modify, or create derivative works of the App</li>
+                    <li>❌ Reverse engineer, decompile, or disassemble the App</li>
+                    <li>❌ Remove or alter any copyright, trademark, or proprietary notices</li>
+                    <li>❌ Rent, lease, lend, sell, sublicense, or transfer the App</li>
+                    <li>❌ Use the App for any commercial purpose without our written consent</li>
+                    <li>❌ Circumvent or disable any security features</li>
+                    <li>❌ Use automated systems (bots, scripts) to access the App</li>
+                    <li>❌ Interfere with or disrupt the App's servers or networks</li>
+                </ul>
+
+                <h3>3.3 Ownership</h3>
+                <p>The App and all intellectual property rights remain our exclusive property. This license does not grant you any ownership rights.</p>
+
+                <h3>3.4 Updates and Modifications</h3>
+                <p>We may:</p>
+                <ul>
+                    <li>Release updates, upgrades, or new versions of the App</li>
+                    <li>Modify or discontinue features at any time</li>
+                    <li>Require you to update to continue using the App</li>
+                </ul>
+                <p>Updates may be automatic or require manual installation depending on your device settings.</p>
+            </section>
+
+            <!-- User Conduct -->
+            <section id="user-conduct">
+                <h2>4. User Conduct and Responsibilities</h2>
+
+                <h3>4.1 Acceptable Use</h3>
+                <p>You agree to use the App only for its intended purpose: personal daily check-ins and life tracking.</p>
+
+                <h3>4.2 Prohibited Conduct</h3>
+                <p>You agree NOT to:</p>
+                <ul>
+                    <li>Use the App in any way that violates laws or regulations</li>
+                    <li>Impersonate any person or entity</li>
+                    <li>Upload or transmit malicious code (viruses, malware)</li>
+                    <li>Attempt to gain unauthorized access to the App or related systems</li>
+                    <li>Interfere with other users' use of the App</li>
+                    <li>Use the App to harass, abuse, or harm others</li>
+                    <li>Collect or store personal data about other users</li>
+                    <li>Use the App for any illegal purpose</li>
+                </ul>
+
+                <h3>4.3 Your Content</h3>
+                <p>You retain ownership of content you create in the App (journal entries, photos).</p>
+                <p>By using the App, you grant us a limited license to:</p>
+                <ul>
+                    <li>Store your content on your device and in cloud backups (if enabled)</li>
+                    <li>Process your content to provide App features</li>
+                    <li>Use anonymous, aggregated data for App improvements</li>
+                </ul>
+
+                <h3>4.4 Content Standards</h3>
+                <p>Your journal entries and photos must NOT contain:</p>
+                <ul>
+                    <li>Illegal content</li>
+                    <li>Content that promotes violence or harm</li>
+                    <li>Sexually explicit material involving minors</li>
+                    <li>Content that infringes others' intellectual property rights</li>
+                </ul>
+                <p><em>Note: Your journal is private and not reviewed by us unless required by law or you report an issue.</em></p>
+
+                <h3>4.5 Account Security</h3>
+                <p>You are responsible for:</p>
+                <ul>
+                    <li>Maintaining the security of your device</li>
+                    <li>Keeping your device passcode/biometric authentication secure</li>
+                    <li>Any activity that occurs through your installation of the App</li>
+                    <li>Notifying us immediately of any unauthorized use</li>
+                </ul>
+            </section>
+
+            <!-- Purchases and Payment -->
+            <section id="purchases">
+                <h2>5. Purchases and Payment</h2>
+
+                <h3>5.1 One-Time Purchase</h3>
+                <p>I'm Alive is available for a one-time purchase price of <strong>$7.99 USD</strong> (or equivalent in your local currency).</p>
+
+                <h3>5.2 Payment Processing</h3>
+                <div class="info-box">
+                    <p>All payments are processed by:</p>
+                    <ul>
+                        <li><strong>iOS:</strong> Apple App Store (subject to Apple's Terms)</li>
+                        <li><strong>Android:</strong> Google Play (subject to Google's Terms)</li>
+                    </ul>
+                    <p>We do NOT process payments directly or have access to your payment information.</p>
+                </div>
+
+                <h3>5.3 Pricing</h3>
+                <ul>
+                    <li>Prices are subject to change with notice</li>
+                    <li>Price changes do not affect existing purchases</li>
+                    <li>Prices may vary by region due to currency conversion and taxes</li>
+                </ul>
+
+                <h3>5.4 Refund Policy</h3>
+                <p><strong>iOS Users:</strong></p>
+                <ul>
+                    <li>Refunds are handled by Apple according to their refund policy</li>
+                    <li>Request refunds through the App Store or <a href="https://reportaproblem.apple.com/" class="contact-link" target="_blank">reportaproblem.apple.com</a></li>
+                    <li>Refunds are typically available within 14 days of purchase</li>
+                </ul>
+
+                <p><strong>Android Users:</strong></p>
+                <ul>
+                    <li>Refunds are handled by Google according to their refund policy</li>
+                    <li>Request refunds through Google Play within 48 hours of purchase</li>
+                    <li>After 48 hours, contact us at <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a></li>
+                </ul>
+
+                <h3>5.5 Taxes</h3>
+                <p>Prices may not include applicable taxes (VAT, sales tax, etc.). Taxes are added at checkout based on your location.</p>
+
+                <h3>5.6 No Subscriptions</h3>
+                <p>I'm Alive does NOT use subscriptions. Your one-time purchase provides lifetime access to the App and all core features.</p>
+
+                <h3>5.7 Future Paid Features</h3>
+                <p>We may offer optional paid features in the future (e.g., premium themes). These will be:</p>
+                <ul>
+                    <li>Clearly marked as optional</li>
+                    <li>Not required for core functionality</li>
+                    <li>Subject to separate purchase terms</li>
+                </ul>
+            </section>
+
+            <!-- Emergency Contacts -->
+            <section id="emergency-contacts">
+                <h2>6. Emergency Contact Feature</h2>
+
+                <h3>6.1 Feature Description</h3>
+                <p>The App includes an optional emergency contact feature that:</p>
+                <ul>
+                    <li>Monitors your daily check-ins</li>
+                    <li>Sends notifications to designated contacts if you miss 3 consecutive days</li>
+                    <li>Provides your name and last check-in date to contacts</li>
+                </ul>
+
+                <h3>6.2 Important Limitations</h3>
+                <div class="warning-box">
+                    <strong>This is NOT an Emergency Service:</strong>
+                    <ul>
+                        <li>❌ The App is NOT a substitute for emergency services (911, 112, etc.)</li>
+                        <li>❌ The App does NOT provide real-time monitoring</li>
+                        <li>❌ The App does NOT guarantee notifications will be delivered</li>
+                        <li>❌ The App does NOT verify that contacts receive or act on notifications</li>
+                        <li>❌ The App is NOT intended for medical or safety-critical purposes</li>
+                    </ul>
+                </div>
+
+                <h3>6.3 User Responsibilities</h3>
+                <p>You are responsible for:</p>
+                <ul>
+                    <li>Ensuring your emergency contacts are accurate and up-to-date</li>
+                    <li>Obtaining consent from contacts before adding them</li>
+                    <li>Informing contacts about how the feature works</li>
+                    <li>Using appropriate emergency services for urgent situations</li>
+                </ul>
+
+                <h3>6.4 Disclaimer of Liability</h3>
+                <p>We are not liable for:</p>
+                <ul>
+                    <li>Failure of notifications to be delivered</li>
+                    <li>Contacts not receiving or responding to notifications</li>
+                    <li>Any harm resulting from reliance on this feature</li>
+                    <li>Network or device failures preventing notifications</li>
+                </ul>
+
+                <h3>6.5 Consent and Privacy</h3>
+                <p>By using this feature, you confirm that:</p>
+                <ul>
+                    <li>You have obtained consent from your emergency contacts</li>
+                    <li>You authorize us to share your name and check-in status with them</li>
+                    <li>You understand the limitations described above</li>
+                </ul>
+            </section>
+
+            <!-- Intellectual Property -->
+            <section id="intellectual-property">
+                <h2>7. Intellectual Property Rights</h2>
+
+                <h3>7.1 Our Intellectual Property</h3>
+                <p>The App and all related materials are protected by copyright, trademark, and other intellectual property laws.</p>
+
+                <p>We own or have licensed rights to:</p>
+                <ul>
+                    <li>The App's source code and software</li>
+                    <li>App design, graphics, and user interface</li>
+                    <li>The "I'm Alive" name and logo</li>
+                    <li>All documentation and marketing materials</li>
+                    <li>All trademarks, service marks, and trade names</li>
+                </ul>
+
+                <h3>7.2 Your Intellectual Property</h3>
+                <p>You retain all rights to content you create:</p>
+                <ul>
+                    <li>Your journal entries (text)</li>
+                    <li>Photos you attach to entries</li>
+                    <li>Any other user-generated content</li>
+                </ul>
+
+                <h3>7.3 License to Your Content</h3>
+                <p>By using the App, you grant us a limited, non-exclusive license to:</p>
+                <ul>
+                    <li>Store and process your content to provide App features</li>
+                    <li>Create backups of your content (if cloud backup enabled)</li>
+                    <li>Use anonymous, aggregated data for analytics and improvements</li>
+                </ul>
+                <p>This license terminates when you delete your content or uninstall the App.</p>
+
+                <h3>7.4 Copyright Infringement</h3>
+                <p>If you believe content in the App infringes your copyright, contact us at:</p>
+                <p>Email: <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a></p>
+                <p>Include:</p>
+                <ul>
+                    <li>Description of the copyrighted work</li>
+                    <li>Location of the infringing content</li>
+                    <li>Your contact information</li>
+                    <li>Statement of good faith belief</li>
+                    <li>Statement under penalty of perjury</li>
+                    <li>Your physical or electronic signature</li>
+                </ul>
+            </section>
+
+            <!-- Disclaimers -->
+            <section id="disclaimers">
+                <h2>8. Disclaimers and Warranties</h2>
+
+                <h3>8.1 "AS IS" and "AS AVAILABLE" Basis</h3>
+                <div class="warning-box">
+                    <p><strong>IMPORTANT:</strong> The App is provided "AS IS" and "AS AVAILABLE" without warranties of any kind, either express or implied.</p>
+                </div>
+
+                <h3>8.2 No Warranties</h3>
+                <p>To the maximum extent permitted by law, we disclaim all warranties, including but not limited to:</p>
+                <ul>
+                    <li>Implied warranties of merchantability</li>
+                    <li>Fitness for a particular purpose</li>
+                    <li>Non-infringement</li>
+                    <li>Accuracy, reliability, or completeness</li>
+                    <li>Uninterrupted or error-free operation</li>
+                    <li>Security or freedom from viruses</li>
+                </ul>
+
+                <h3>8.3 Not a Medical or Safety Device</h3>
+                <p>The App is for personal motivation and tracking purposes only:</p>
+                <ul>
+                    <li>❌ NOT intended for medical diagnosis or treatment</li>
+                    <li>❌ NOT a substitute for professional medical advice</li>
+                    <li>❌ NOT a safety-critical or life-saving device</li>
+                    <li>❌ NOT intended to detect or prevent emergencies</li>
+                </ul>
+
+                <h3>8.4 No Guarantee of Availability</h3>
+                <p>We do not guarantee:</p>
+                <ul>
+                    <li>Continuous availability of the App</li>
+                    <li>Compatibility with all devices</li>
+                    <li>Error-free operation</li>
+                    <li>Backup or recovery of your data</li>
+                </ul>
+
+                <h3>8.5 Third-Party Services</h3>
+                <p>The App may depend on third-party services (iCloud, Google Drive, push notifications). We are not responsible for:</p>
+                <ul>
+                    <li>Availability or performance of third-party services</li>
+                    <li>Changes to third-party terms or pricing</li>
+                    <li>Data loss due to third-party issues</li>
+                </ul>
+            </section>
+
+            <!-- Limitation of Liability -->
+            <section id="limitation-liability">
+                <h2>9. Limitation of Liability</h2>
+
+                <h3>9.1 Exclusion of Damages</h3>
+                <div class="warning-box">
+                    <p><strong>TO THE MAXIMUM EXTENT PERMITTED BY LAW:</strong></p>
+                    <p>We shall NOT be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
+                    <ul>
+                        <li>Loss of data or content</li>
+                        <li>Loss of profits or revenue</li>
+                        <li>Loss of business opportunities</li>
+                        <li>Personal injury or emotional distress</li>
+                        <li>Costs of substitute services</li>
+                    </ul>
+                    <p>This applies even if we were advised of the possibility of such damages.</p>
+                </div>
+
+                <h3>9.2 Cap on Liability</h3>
+                <p>Our total liability for all claims arising from the App shall not exceed the amount you paid for the App (currently $7.99 USD).</p>
+
+                <h3>9.3 Basis of the Bargain</h3>
+                <p>The limitations in this section reflect the allocation of risk between you and us. This limitation is a fundamental element of our agreement.</p>
+
+                <h3>9.4 Jurisdictional Limitations</h3>
+                <p>Some jurisdictions do not allow exclusions or limitations of certain warranties or liabilities. In such jurisdictions, our liability is limited to the maximum extent permitted by law.</p>
+
+                <h3>9.5 Indemnification</h3>
+                <p>You agree to indemnify, defend, and hold harmless us and our affiliates, officers, directors, employees, and agents from any claims, damages, losses, liabilities, and expenses (including legal fees) arising from:</p>
+                <ul>
+                    <li>Your use or misuse of the App</li>
+                    <li>Your violation of these Terms</li>
+                    <li>Your violation of any rights of another person</li>
+                    <li>Your content uploaded to the App</li>
+                </ul>
+            </section>
+
+            <!-- Termination -->
+            <section id="termination">
+                <h2>10. Termination</h2>
+
+                <h3>10.1 Termination by You</h3>
+                <p>You may terminate this agreement at any time by:</p>
+                <ul>
+                    <li>Uninstalling the App from your device</li>
+                    <li>Deleting your account through Settings → Delete Account</li>
+                    <li>Ceasing all use of the App</li>
+                </ul>
+
+                <h3>10.2 Termination by Us</h3>
+                <p>We may suspend or terminate your access to the App:</p>
+                <ul>
+                    <li>If you violate these Terms</li>
+                    <li>If you engage in prohibited conduct</li>
+                    <li>If we discontinue the App</li>
+                    <li>For any reason with or without notice</li>
+                </ul>
+
+                <h3>10.3 Effect of Termination</h3>
+                <p>Upon termination:</p>
+                <ul>
+                    <li>Your license to use the App immediately ends</li>
+                    <li>You must cease all use and delete the App</li>
+                    <li>We may delete your data from our servers (if applicable)</li>
+                    <li>Provisions that should survive (liability, indemnification) remain in effect</li>
+                </ul>
+
+                <h3>10.4 No Refunds Upon Termination</h3>
+                <p>Termination does not entitle you to a refund unless:</p>
+                <ul>
+                    <li>We discontinue the App within 90 days of your purchase (pro-rata refund)</li>
+                    <li>You're eligible under Apple or Google's refund policies</li>
+                </ul>
+
+                <h3>10.5 Data Retention After Termination</h3>
+                <p>After termination:</p>
+                <ul>
+                    <li>Local data on your device remains until you delete the App</li>
+                    <li>Cloud backups (iCloud/Google Drive) follow those platforms' retention policies</li>
+                    <li>Anonymous analytics data may be retained for legal compliance</li>
+                </ul>
+            </section>
+
+            <!-- Dispute Resolution -->
+            <section id="disputes">
+                <h2>11. Dispute Resolution</h2>
+
+                <h3>11.1 Informal Resolution</h3>
+                <p>Before filing a formal claim, please contact us at <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a> to attempt informal resolution. We'll work with you to resolve issues within 30 days.</p>
+
+                <h3>11.2 Governing Law</h3>
+                <p>These Terms are governed by the laws of <strong>Hong Kong Special Administrative Region</strong>, without regard to conflict of law principles.</p>
+
+                <h3>11.3 Jurisdiction and Venue</h3>
+                <p>Any legal action must be brought in the courts located in <strong>Hong Kong Special Administrative Region</strong>. You consent to the exclusive jurisdiction of these courts.</p>
+
+                <h3>11.4 Arbitration (US Users)</h3>
+                <p>For users in the United States, disputes may be resolved through binding arbitration in accordance with the American Arbitration Association (AAA) rules, except:</p>
+                <ul>
+                    <li>Claims in small claims court</li>
+                    <li>Intellectual property disputes</li>
+                    <li>Requests for injunctive relief</li>
+                </ul>
+
+                <h3>11.5 Class Action Waiver</h3>
+                <p>You agree to resolve disputes individually. You waive the right to participate in class actions, class arbitrations, or representative actions.</p>
+            </section>
+
+            <!-- Changes to Terms -->
+            <section id="changes">
+                <h2>12. Changes to These Terms</h2>
+
+                <h3>12.1 Right to Modify</h3>
+                <p>We reserve the right to modify these Terms at any time. Changes may be made due to:</p>
+                <ul>
+                    <li>Legal or regulatory requirements</li>
+                    <li>New features or services</li>
+                    <li>Security improvements</li>
+                    <li>User feedback</li>
+                </ul>
+
+                <h3>12.2 Notice of Changes</h3>
+                <p>We will notify you of material changes by:</p>
+                <ul>
+                    <li>In-app notification</li>
+                    <li>Email (if we have your email)</li>
+                    <li>Updating the "Last Updated" date</li>
+                    <li>Requiring acceptance before continuing to use the App</li>
+                </ul>
+
+                <h3>12.3 Acceptance of Changes</h3>
+                <p>By continuing to use the App after changes take effect, you accept the modified Terms. If you don't agree, you must stop using the App.</p>
+
+                <h3>12.4 Version History</h3>
+                <ul>
+                    <li><strong>Version 1.0</strong> - January 11, 2026 - Initial release</li>
+                </ul>
+            </section>
+
+            <!-- Miscellaneous -->
+            <section id="miscellaneous">
+                <h2>13. Miscellaneous</h2>
+
+                <h3>13.1 Severability</h3>
+                <p>If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions remain in full force and effect.</p>
+
+                <h3>13.2 Waiver</h3>
+                <p>Our failure to enforce any right or provision does not constitute a waiver of that right or provision.</p>
+
+                <h3>13.3 Assignment</h3>
+                <p>You may not assign or transfer these Terms. We may assign these Terms to any affiliate or successor without notice.</p>
+
+                <h3>13.4 Entire Agreement</h3>
+                <p>These Terms and our Privacy Policy constitute the entire agreement between you and us regarding the App.</p>
+
+                <h3>13.5 Force Majeure</h3>
+                <p>We are not liable for failure to perform due to causes beyond our reasonable control, including:</p>
+                <ul>
+                    <li>Natural disasters</li>
+                    <li>War or terrorism</li>
+                    <li>Internet or telecommunications failures</li>
+                    <li>Government actions</li>
+                    <li>Pandemics or epidemics</li>
+                </ul>
+
+                <h3>13.6 Survival</h3>
+                <p>Provisions that by their nature should survive termination shall survive, including:</p>
+                <ul>
+                    <li>Intellectual property rights</li>
+                    <li>Disclaimers and limitations of liability</li>
+                    <li>Indemnification obligations</li>
+                    <li>Dispute resolution provisions</li>
+                </ul>
+
+                <h3>13.7 Language</h3>
+                <p>These Terms are written in English. Any translations are provided for convenience only. In case of conflict, the English version prevails.</p>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact">
+                <h2>14. Contact Information</h2>
+
+                <h3>14.1 Questions About These Terms</h3>
+                <p>If you have questions about these Terms of Service, please contact us:</p>
+
+                <div class="highlight-box">
+                    <p><strong>General Support:</strong> <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a></p>
+                    <p><strong>Legal Inquiries:</strong> <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a></p>
+                    <p><strong>Privacy Questions:</strong> <a href="mailto:developer@codescie.com" class="contact-link">developer@codescie.com</a></p>
+                    <p><strong>Website:</strong> <a href="https://codescie.com" class="contact-link" target="_blank">https://codescie.com</a></p>
+                </div>
+
+                <h3>14.2 Mailing Address</h3>
+                <p>
+                    CODESCIENCE NETWORK TECHNOLOGY LIMITED<br>
+                    Room 1204, Mong Kok Commercial Centre<br>
+                    16 Argyle Street, Mong Kok<br>
+                    Hong Kong
+                </p>
+
+                <h3>14.3 Response Time</h3>
+                <p>We aim to respond to all inquiries within 48-72 hours during business days.</p>
+            </section>
+
+            <!-- Acknowledgment -->
+            <section id="acknowledgment">
+                <h2>15. Acknowledgment</h2>
+
+                <p>By using I'm Alive, you acknowledge that:</p>
+                <ul>
+                    <li>✓ You have read and understood these Terms of Service</li>
+                    <li>✓ You agree to be bound by these Terms</li>
+                    <li>✓ You understand the limitations and disclaimers</li>
+                    <li>✓ You meet the eligibility requirements</li>
+                    <li>✓ You understand that the App is not a medical device or emergency service</li>
+                    <li>✓ You accept responsibility for your use of the App</li>
+                </ul>
+
+                <div class="info-box">
+                    <p><strong>Thank you for using I'm Alive!</strong></p>
+                    <p>We're committed to providing a simple, privacy-focused app to help you celebrate being alive every day. If you have any questions or feedback, we'd love to hear from you.</p>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 CODESCIENCE NETWORK TECHNOLOGY LIMITED. All rights reserved.</p>
+            <p>
+                <a href="index.html" class="contact-link">Documentation Hub</a> |
+                <a href="terms-of-service.html" class="contact-link">Terms of Service</a> |
+                <a href="privacy-policy.html" class="contact-link">Privacy Policy</a>
+            </p>
+            <p style="margin-top: 20px;">
+                Every day is proof. You're still here. 🌅
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
